@@ -1,0 +1,105 @@
+01;1;¿Quién pintó la famosa obra La Mona Lisa?;Leonardo da Vinci;Miguel Ángel;Rafael;Rembrandt;Leonardo da Vinci
+02;1;¿Qué atleta ostenta el récord mundial de los 100 metros planos en masculino?;Usain Bolt;Carl Lewis;Michael Johnson;Justin Gatlin;Usain Bolt
+03;1;¿Qué actor interpretó a Tony Stark en el universo cinematográfico de Marvel?;Robert Downey Jr.;Chris Hemsworth;Mark Ruffalo;Chris Evans;Robert Downey Jr.
+04;1;¿En qué serie de televisión aparece el personaje Walter White?;Breaking Bad;The Sopranos;Narcos;Stranger Things;Breaking Bad
+05;1;¿Cuál es la capital de Francia?;París;Berlín;Londres;Roma;París
+06;1;¿En qué continente se encuentra el desierto del Sahara?;África;Asia;América;Oceanía;África
+07;1;¿En qué año terminó la Segunda Guerra Mundial?;1945;1941;1950;1939;1945
+08;1;¿Qué océano se encuentra al este de Estados Unidos?;Océano Atlántico;Océano Pacífico;Océano Índico;Mar Caribe;Océano Atlántico
+09;1;¿Qué tipo de fruta es la mandarina?;Cítrica;Tropical;Fruta del bosque;Drupa;Cítrica
+10;1;¿Quién es conocido como el padre de la teoría de la relatividad?;Albert Einstein;Isaac Newton;Nikola Tesla;Galileo Galilei;Albert Einstein
+11;1;¿Quién inventó la bombilla eléctrica?;Thomas Edison;Alexander Graham Bell;Nikola Tesla;Benjamin Franklin;Thomas Edison
+12;1;¿Qué elemento tiene el símbolo químico O?;Oxígeno;Oro;Osmio;Ozono;Oxígeno
+13;1;¿Qué civilización construyó las pirámides de Giza?;Egipcia;Maya;Inca;Azteca;Egipcia
+14;1;¿En qué película de animación aparece el personaje de Simba?;El Rey León;La Bella y la Bestia;Aladdín;Mulan;El Rey León
+15;1;¿En qué año cayó el Muro de Berlín?;1989;1987;1991;1985;1989
+16;2;¿Quién pintó la obra "La noche estrellada"?;Vincent van Gogh;Claude Monet;Pablo Piccaso;Salvador Dalí;Vincent van Gogh
+17;2;¿Qué imperio controlaba gran parte de Europa durante el Renacimiento?;Imperio Español;Imperio Mongol;Imperio Romano;Imperio Otomano;Imperio Español
+18;2;¿Qué banda británica es conocida por éxitos como "Radio Ga Ga"?;Queen;The Beatles;Rolling Stones;RadioHead;Queen
+19;2;¿Qué país ganó la medalla de oro en baloncesto en los Juegos Olímpicos de 2016?;Estados Unidos;España;Argentina;Francia;Estados Unidos
+20;2;¿En qué deporte se realiza el slam dunk?;Baloncesto;Fútbol;Hockey;Rugby;Baloncesto
+21;2;¿En qué año se estrenó la película The Matrix?;1999;2000;1995;2002;1999
+22;2;¿Qué actor protagoniza la película Inception?;Leonardo DiCaprio;Tom Hardy;Matt Damon;Christian Bale;Leonardo DiCaprio
+23;2;¿Cuál es el río más ancho de Europa?;El Rin;El Nilo;Volga;Neretva;El Rin
+24;2;¿En qué deporte se celebran los Grand Slam de Wimbledon?;Tenis;Bádminton;Golf;Ping-pong;Tenis
+25;2;¿Quién fue el primer presidente de Estados Unidos?;George Washington;Thomas Jefferson;Abraham Lincoln;John Adams;George Washington
+26;2;¿Qué científico formuló la teoría de la evolución de las especies?;Charles Darwin;Albert Einstein;Louis Pasteur;Gregor Mendel;Charles Darwin
+27;2;¿Quién escribió la novela "Don Quijote de la Mancha"?;Miguel de Cervantes;Gabriel García Márquez;Federico García Lorca;Mario Vargas Llosa;Miguel de Cervantes
+28;2;¿En qué año el humano aterrizó por primera vez en la Luna?;1969;1957;1972;1981;1969
+29;2;¿Cuál es el país más grande del mundo por Km2?;Rusia;Canadá;China;Estados Unidos;Rusia
+30;2;¿Cuál es el metal más conductor de electricidad?;Plata;Oro;Cobre;Aluminio;Plata
+31;3;¿Qué tipo de pasta italiana se caracteriza por su forma de caracol?;Conchiglie;Fusilli;Penne;Ravioli;Conchiglie
+32;3;¿Cuál fue el principal objetivo de la Revolución Francesa de 1789?;Derrocar a la monarquía;Crear una república;Expandir el imperio;Democracia en Europa;Derrocar a la monarquía
+33;3;Nombre del general que sacrifica su vida para salvar a San Martín;Cabral;Bernardo O´Higgins;Simón Bolívar;José Paso;Cabral
+34;3;¿Qué equipo de Fórmula 1 tiene más campeonatos de constructores?;Ferrari;Mercedes;McLaren;Red Bull;Ferrari
+35;3;¿En qué siglo se desarrolló el Renacimiento?;Siglo XV-XVI;Siglo XIX-XX;Siglo XVII-XVIII;Siglo XIV-XV;Siglo XV-XVI
+36;3;¿Qué director de cine es conocido por la trilogía de "El Señor de los Anillos"?;Peter Jackson;Christopher Nolan;Ridley Scott;James Cameron;Peter Jackson
+37;3;¿Cuál es la capital de Ucrania?;Kiev;Estocolmo;Botswana;Dinipro;Kiev
+38;3;¿Qué escritor escribió la famosa novela 1984?;George Orwell;Aldous Huxley;Ray Bradbury;Franz Kafka;George Orwell
+39;3;¿Qué científico formuló las leyes del movimiento y la gravitación universal?;Isaac Newton;Albert Einstein;Nikola Tesla;Charles Darwin;Isaac Newton
+40;3;¿Cuál es el idioma más hablado en el mundo por número de hablantes nativos?;Chino mandarín;Español;Inglés;Hindi;Chino mandarín
+41;3;¿En qué año comenzó la Primera Guerra Mundial?;1914;1912;1918;1920;1914
+42;3;¿Qué país es conocido como la tierra del sol naciente?;Japón;China;Corea del Sur;India;Japón
+43;3;¿Qué país es reconocido por inventar la pólvora?;China;India;Japón;Grecia;China
+44;3;¿Qué famoso físico teórico escribió "Breve historia del tiempo"?;Stephen Hawking;Richard Feynman;Carl Sagan;Albert Einstein;Stephen Hawking
+45;3;¿Qué tipo de radiación descubrió Marie Curie?;Radiactividad;Rayos microondas;Rayos X;Rayos gamma;Radiactividad
+46;4;¿Qué poeta escribió "Cien sonetos de amor"?;Pablo Neruda;Jorge Luis Borges;Octavio Paz;Gabriela Mistral;Pablo Neruda
+47;4;¿Qué océano es el más profundo?;Océano Pacífico;Océano Atlántico;Océano Índico;Océano Ártico;Océano Pacífico
+48;4;¿Cómo se llama la estrella más cercana al Sol?;Próxima Centauri;Alfa Centauri;Sirio;Polaris;Próxima Centauri
+49;4;¿Cuál es el gas más abundante en la atmósfera terrestre?;Nitrógeno;Oxígeno;Dióxido de carbono;Argón;Nitrógeno
+50;4;¿Quién fue el primer humano en viajar al espacio?;Yuri Gagarin;Neil Armstrong;Buzz Aldrin;Valentina Tereshkova;Yuri Gagarin
+51;4;¿Cuál de estas canciones no es de Bob Marley?;Lonely Avenue;Is this love?;Sun is shining;Jamming;Lonely Avenue
+52;4;¿En qué deporte se utiliza una red y una pluma?;Bádminton;Tenis;Voleibol;Squash;Bádminton
+53;4;¿Cuál de las siguientes obras no es de William Shakespeare?;La Ilíada;Hamlet;Macbeth;Otelo;La Ilíada
+54;4;¿Qué director es conocido por películas como Pulp Fiction y Kill Bill?;Quentin Tarantino;Martin Scorsese;Steven Spielberg;Tim Burton;Quentin Tarantino
+55;4;¿Qué país es famoso por sus tulipanes y molinos de viento?;Países Bajos;Dinamarca;Bélgica;Noruega;Países Bajos
+56;4;¿Qué instrumento musical tiene 88 teclas?;Piano;Órgano;Clavecín;Acordeón;Piano
+57;4;¿En qué país está el desierto de Lut?;Irán;Arabia Saudita;Egipto;Irak;Irán
+58;4;¿Qué animal puede ver 360°?;Camaleón;Araña;Búho;Águila;Camaleón
+59;4;¿Qué cohete fue usado para ir a la Luna en 1969?;Saturn V;Delta IV Heavy;Sputnik;Apollo 11;Saturn V
+60;4;¿Qué hormona regula el ciclo del sueño?;Melatonina;Oxitocina;Dopamina;Serotonina;Melatonina
+61;5;¿Qué bebida se conoce como "el néctar de los dioses" en la mitología griega?;Ambrosía;Hidromiel;Vino;Agua;Ambrosía
+62;5;¿Quién escribió el poema épico "La Divina Comedia"?;Dante Alighieri;William Shakespeare;Homer;Geoffrey Chaucer;Dante Alighieri
+63;5;¿Quién compuso la Sinfonía n.° 9?;Beethoven;Mozart;Bach;Schubert;Beethoven
+64;5;¿Cuál es el nombre del pintor que creó la obra Guernica?;Pablo Picasso;Salvador Dalí;Joan Miró;Diego Rivera;Pablo Picasso
+65;5;¿Qué artista es conocido por su estilo surrealista y su icónica obra La persistencia de la memoria?;Salvador Dalí;René Magritte;Giorgio de Chirico;Max Ernest;Salvador Dalí
+66;5;¿En qué país fue el mundial de fútbol masculino en 1958?;Suecia;Alemania;Inglaterra;Italia;Suecia
+67;5;¿Cuál de estas redes sociales salió primero?;LinkedIn;MySpace;Facebook;Hi5;LinkedIn
+68;5;¿Cómo se llamaba el vuelo que desapareció el 8 de marzo de 2014?;MH370;AF447;QZ8501;PK8303;MH370
+69;5;¿Cómo se llaman las batallas en las que perdió Manuel Belgrano?;Vilcapugio y Ayohúma;Maipú y San Lorenzo;Chacabuco y Caseros;Cancha Rayada y Tucumán;Vilcapugio y Ayohúma
+70;5;¿Cómo se llama el máximo goleador en la historia de los mundiales hasta el año 2023?;Miroslav Klose;Lionel Messi;Pelé;Ronaldo Nazario;Miroslav Klose
+71;5;¿Quién ganó la Eurocopa del año 2004?;Grecia;Portugal;Italia;Alemania;Grecia
+72;5;Clasificación de triángulos cuyos ángulos son menores a 90°;Acutángulo;Obtusángulo;Isósceles;Rectángulo;Acutángulo
+73;5;¿Cómo se conoce a la suma entre la energía cinética y potencial?;Mecánica;Hidráulica;Eléctrica;Geotérmica;Mecánica
+74;5;¿Cuánto tarda, aproximadamente, en llegar la luz del Sol a la Tierra?;8 minutos;8 segundos;5 minutos;5 segundos;8 minutos
+75;5;¿Qué escritor es considerado el padre de la ciencia ficción?;Julio Verne;H.G. Wells;Isaac Asimov;Ray Bradbury;Julio Verne
+76;6;¿Cuál es el récord mundial de más victorias en el Tour de Francia por un ciclista?;7;5;6;8;7
+77;6;¿Qué tecnología es más útil para procesar datos en paralelo?;GPU;HDD;SSD;CPU;GPU
+78;6;¿Qué significa la sigla LED?;Diodo Emisor de Luz;Luz Electrónica Dinámica;Luz de Energía Directa;Luz de Emisión Directa;Diodo Emisor de Luz
+79;6;¿Cómo se llama el hueso más pequeño del cuerpo humano?;Estribo;Yunque;Martillo;Tibia;Estribo
+80;6;¿Cuál de las siguientes es una partícula elemental de la materia?;Quarks;Cationes;Átomos;Electrones;Quarks
+81;6;¿Cuál es la capital de Croacia?;Zagreb;Drama;Hell;Tallin;Zagreb
+82;6;¿En qué país se realiza el Festival de la Castaña?;Suiza;Noruega;Islandia;Dinamarca;Suiza
+83;6;¿Qué tipo de vino es utilizado para hacer un bellini?;Prosecco;Champagne;Cava;Vino tinto;Prosecco
+84;6;¿Cuál es el nombre del famoso queso italiano hecho con leche de búfala?;Mozzarella;Parmigiano Reggiano;Ricotta;Gorgonzola;Mozzarella
+85;6;¿Qué tipo de arroz se utiliza comúnmente para hacer sushi?;Arroz de grano corto;Arroz basmati;Arroz jazmín;Arroz integral;Arroz de grano corto
+86;6;¿Qué bebida alcohólica se obtiene a partir de la destilación del agave?;Tequila;Ron;Vodka;Pisco;Tequila
+87;6;¿Qué pintor español es famoso por su periodo azul?;Pablo Picasso;Salvador Dalí;Francisco de Goya;Joan Miró;Pablo Picasso
+88;6;¿Cuál de las siguientes series no es un anime?;Campeones Sendokai;Heidi;Candy Candy;Detective Conan;Campeones Sendokai
+89;6;¿Cómo se llama el canto caracterizado por el cambio rápido entre voz de pecho y falsete?;Yodel;Canto Gregoriano;Yolerei;Canto Montañés;Yodel
+90;6;¿Qué lingüista desarrolló la gramática generativa?;Noam Chomsky;Ferdinand de Saussure;Edward Sapir;Roman Jakobson;Noam Chomsky
+91;7;¿Cuál es el metal más ligero?;Litio;Aluminio;Hierro;Mercurio;Litio
+92;7;¿Qué planeta tiene más lunas en el sistema solar?;Saturno;Júpiter;Urano;Neptuno;Saturno
+93;7;¿Cuál de estas proteínas no es del huevo?;Ovoalbúmina;Triptófano;Leucina;Treonina;Ovoalbúmina
+94;7;¿Cuál de estos países tiene armas en su bandera?;Mozambique;Niger;Nigeria;Burkina Faso;Mozambique
+95;7;¿Qué país es conocido como la cuna de la democracia?;Grecia;Roma;Egipto;India;Grecia
+96;7;¿Qué gas es conocido como el gas de la risa?;Óxido nitroso;Helio;Metano;Argón;Óxido nitroso
+97;7;¿Qué matemático ideó el concepto de números transfinitos?;Georg Cantor;Henri Poincaré;Kurt Gödel;Blaise Pascal;Georg Cantor
+98;7;¿Qué químico descubrió el polonio y el radio?;Marie Curie;Antoine Lavoisier;Ernest Rutherford;Dmitri Mendeléyev;Marie Curie
+99;7;¿Qué misión espacial fue la primera en aterrizar en el polo sur de la Luna?;Chandrayaan-3;Artemis I;Chang'e 5;Apollo 17;Chandrayaan-3
+100;7;¿Quién ganó el Premio Nobel de Literatura en 2022?;Annie Ernaux;Olga Tokarczuk;Abdulrazak Gurnah;Kazuo Ishiguro;Annie Ernaux
+101;7;¿Qué tecnología ganó el Turing 2022?;Transformadores;Redes GAN;Compresión de datos;Blockchain;Transformadores
+102;7;¿Qué teoría física busca unificar la relatividad general y la mecánica cuántica?;Teoría de Cuerdas;Gravedad Relativista;Teoría del Big Bang;Teoría del Caos;Teoría de Cuerdas
+103;7;¿Qué planeta del sistema solar tiene la rotación más rápida?;Júpiter;Mercurio;Venus;Saturno;Júpiter
+104;7;¿Qué civilización es famosa por su escritura cuneiforme?;Sumeria;Egipcia;Griega;China;Sumeria
+105;7;¿Qué método permite el estudio de sistemas no lineales?;Teoría del caos;Análisis espectral;Transformada de Fourier;Método de Monte Carlo;Teoría del caos

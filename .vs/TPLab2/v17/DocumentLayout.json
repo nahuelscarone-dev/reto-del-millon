@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\clspreguntas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\clspreguntas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\clssonidosnaudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\clssonidosnaudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\clspregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\clspregunta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\clsarchivopreguntas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\clsarchivopreguntas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\clsarchivoestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\clsarchivoestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\frmpartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\frmpartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\frmresultado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\frmresultado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\frmestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\frmestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2v1.csproj|C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\tplab2v1\\frmpartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2v1.csproj|solutionrelative:tplab2v1\\frmpartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2v1.csproj|C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\tplab2v1\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2v1.csproj|solutionrelative:tplab2v1\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|c:\\users\\gz tienda\\onedrive\\escritorio\\tplab2v1\\tplab2v1\\frmpartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2.csproj|solutionrelative:tplab2v1\\frmpartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2v1.csproj|C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\tplab2v1\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076B03B9-0962-4324-A9B3-5A8528285011}|TPLab2v1\\TPLab2v1.csproj|solutionrelative:tplab2v1\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsSonidosNAudio.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsSonidosNAudio.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\clsSonidosNAudio.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsSonidosNAudio.cs",
+              "RelativeToolTip": "TPLab2v1\\clsSonidosNAudio.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAowJAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:57:30.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsPregunta.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsPregunta.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\clsPregunta.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsPregunta.cs",
+              "RelativeToolTip": "TPLab2v1\\clsPregunta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:56:30.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsArchivoPreguntas.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsArchivoPreguntas.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\clsArchivoPreguntas.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsArchivoPreguntas.cs",
+              "RelativeToolTip": "TPLab2v1\\clsArchivoPreguntas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:56:27.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsArchivoEstadisticas.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsArchivoEstadisticas.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\clsArchivoEstadisticas.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsArchivoEstadisticas.cs",
+              "RelativeToolTip": "TPLab2v1\\clsArchivoEstadisticas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:56:26.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsPreguntas.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsPreguntas.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\clsPreguntas.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\clsPreguntas.cs",
+              "RelativeToolTip": "TPLab2v1\\clsPreguntas.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:56:18.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmResultado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmResultado.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmResultado.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmResultado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPLab2v1\\frmResultado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:55:58.474Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmEstadisticas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmEstadisticas.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmEstadisticas.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmEstadisticas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPLab2v1\\frmEstadisticas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:55:56.965Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPLab2v1\\frmMenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:55:51.087Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmPartida.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmPartida.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmPartida.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TPLab2v1\\TPLab2v1\\frmPartida.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Usuario\\source\\repos\\TPLab2v1\\TPLab2v1\\frmPartida.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T20:26:45.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmMenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs",
+              "RelativeToolTip": "TPLab2v1\\frmMenuPrincipal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T20:26:28.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmMenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Usuario\\source\\repos\\TPLab2v1\\TPLab2v1\\frmMenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T20:26:26.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmPartida.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmPartida.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmPartida.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmPartida.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPLab2v1\\frmPartida.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:55:38.157Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmPartida.cs",
+              "DocumentMoniker": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmPartida.cs",
+              "RelativeDocumentMoniker": "TPLab2v1\\frmPartida.cs",
+              "ToolTip": "C:\\Users\\GZ TIENDA\\OneDrive\\Escritorio\\TPLab2v1\\TPLab2v1\\frmPartida.cs",
+              "RelativeToolTip": "TPLab2v1\\frmPartida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T20:18:57.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
